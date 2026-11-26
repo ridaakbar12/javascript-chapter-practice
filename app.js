@@ -43,7 +43,7 @@ alert("The result of 10 + 5 * 2 is: " + result);
 
 //chapter 8 Concatenating text strings
 var firstName = "Rida";
-var lastName = "Khan";
+var lastName = "Akbar";
 var fullName = firstName + " " + lastName;
 alert("Full name is: " + fullName);
 
